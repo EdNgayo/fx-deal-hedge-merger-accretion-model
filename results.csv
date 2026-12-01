@@ -1,0 +1,5 @@
+strategy,premium,close: avg overrun,close: 95th pct overrun,break: avg P&L,break: 5th pct P&L,all: 95th pct loss
+Unhedged,0.0,-0.5,229.2,0.0,0.0,212.9
+Forward,0.0,-0.0,0.0,-0.5,-219.2,94.8
+Option,54.2,-0.4,54.2,-0.2,-54.2,54.2
+"Half forward, half option",27.1,-0.2,27.1,-0.4,-136.7,74.5
